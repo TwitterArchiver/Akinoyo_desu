@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1567203042872926208",
+    "conversation_id": "2119438095187874154",
+    "created_at": "2026-11-08T14:33:13.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T15:33:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119438095187874154"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jileshiyanshi/…",
+          "end": 57,
+          "expanded_url": "https://twitter.com/jileshiyanshi/status/2119024338959814900",
+          "start": 34,
+          "url": "https://t.co/qq9OVsOpFZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119438095187874154",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119024338959814900",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你们不觉得沐雨假死这么多次终于可以在下次万圣节帮他假活了很有意思吗 https://t.co/qq9OVsOpFZ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1567203042872926208",
+        "conversation_id": "2119438095187874154",
+        "created_at": "2026-11-08T14:33:13.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T15:33:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119438095187874154"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jileshiyanshi/…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/jileshiyanshi/status/2119024338959814900",
+              "start": 34,
+              "url": "https://t.co/qq9OVsOpFZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119438095187874154",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119024338959814900",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你们不觉得沐雨假死这么多次终于可以在下次万圣节帮他假活了很有意思吗 https://t.co/qq9OVsOpFZ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2031216746502533120",
+        "conversation_id": "2119024338959814900",
+        "created_at": "2026-11-07T11:09:06.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T12:09:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119024338959814900"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119024338959814900",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 10830,
+          "like_count": 117,
+          "quote_count": 9,
+          "reply_count": 42,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "沐雨这次是真死了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-06T17:28:25.000Z",
+        "description": "里帐@Aki_MountainE\n梨❤️@Eternal1uv9/@SummerTWT9\n聖 🍜@shungleemain /\n🍐宝宝 @K1ku21_ /\n晓 @Tianxiao0502",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 2,
+                "username": "Aki_MountainE"
+              },
+              {
+                "end": 32,
+                "start": 20,
+                "username": "Eternal1uv9"
+              },
+              {
+                "end": 44,
+                "start": 33,
+                "username": "SummerTWT9"
+              },
+              {
+                "end": 61,
+                "start": 48,
+                "username": "shungleemain"
+              },
+              {
+                "end": 76,
+                "start": 68,
+                "username": "K1ku21_"
+              },
+              {
+                "end": 94,
+                "start": 81,
+                "username": "Tianxiao0502"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/akinoyo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/akinoyo",
+                "start": 0,
+                "url": "https://t.co/IopkqyzpO2"
+              }
+            ]
+          }
+        },
+        "id": "1567203042872926208",
+        "is_identity_verified": false,
+        "location": "偉大的天國",
+        "most_recent_tweet_id": "2119438095187874154",
+        "name": "AkiNoYo！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1567203042872926208/1775441828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040976214756843520/I0deaB8C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1254,
+          "following_count": 1138,
+          "like_count": 5978,
+          "listed_count": 1,
+          "media_count": 180,
+          "tweet_count": 2028
+        },
+        "url": "https://t.co/IopkqyzpO2",
+        "username": "Akinoyo_desu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "本X账号不一定什么时候就没，请添加下方网址的telegram以及Discord以获得持续更新。以禁毒、法律教育及损害减少（harmreduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "jile.bid",
+                "end": 23,
+                "expanded_url": "https://jile.bid/",
+                "start": 0,
+                "url": "https://t.co/7ZLN8vxqmC"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119431796937105584",
+        "name": "极乐实验室🍀",
+        "pinned_tweet_id": "2116003547997446334",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1794111752",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118965480308527104/mD2oCjib_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1726,
+          "following_count": 2749,
+          "like_count": 538,
+          "listed_count": 1,
+          "media_count": 32,
+          "tweet_count": 533
+        },
+        "url": "https://t.co/7ZLN8vxqmC",
+        "username": "jileshiyanshi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

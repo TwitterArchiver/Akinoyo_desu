@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1567203042872926208",
+    "conversation_id": "2112099768847814870",
+    "created_at": "2026-10-19T10:27:03.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T11:27:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112128386625921306"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1217855766167556096",
+          "start": 0,
+          "username": "SummerTwT9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112128386625921306",
+    "in_reply_to_user_id": "1217855766167556096",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112099768847814870",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SummerTwT9 妈妈呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1778,
+        "media_key": "3_2112099754587164672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-viVJbkAACSGO.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112099755631534080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-viZCbYAAmEBe.jpg",
+        "width": 1858
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1567203042872926208",
+        "conversation_id": "2112099768847814870",
+        "created_at": "2026-10-19T10:27:03.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T11:27:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112128386625921306"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1217855766167556096",
+              "start": 0,
+              "username": "SummerTwT9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112128386625921306",
+        "in_reply_to_user_id": "1217855766167556096",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112099768847814870",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SummerTwT9 妈妈呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112099754587164672",
+            "3_2112099755631534080"
+          ]
+        },
+        "author_id": "1217855766167556096",
+        "conversation_id": "2112099768847814870",
+        "created_at": "2026-10-19T08:33:20.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T09:33:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112099768847814870"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ABPRG2KBEv",
+              "end": 23,
+              "expanded_url": "https://x.com/SummerTwT9/status/2112099768847814870/photo/1",
+              "media_key": "3_2112099754587164672",
+              "start": 0,
+              "url": "https://t.co/ABPRG2KBEv"
+            },
+            {
+              "display_url": "pic.x.com/ABPRG2KBEv",
+              "end": 23,
+              "expanded_url": "https://x.com/SummerTwT9/status/2112099768847814870/photo/1",
+              "media_key": "3_2112099755631534080",
+              "start": 0,
+              "url": "https://t.co/ABPRG2KBEv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112099768847814870",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2112099754587164672"
+          },
+          {
+            "media_key": "3_2112099755631534080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 247,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/ABPRG2KBEv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-06T17:28:25.000Z",
+        "description": "里帐@Aki_MountainE\n梨❤️@Eternal1uv9/@SummerTWT9\n聖 🍜@shungleemain /\n🍐宝宝 @K1ku21_ /\n晓 @Tianxiao0502",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 2,
+                "username": "Aki_MountainE"
+              },
+              {
+                "end": 32,
+                "start": 20,
+                "username": "Eternal1uv9"
+              },
+              {
+                "end": 44,
+                "start": 33,
+                "username": "SummerTWT9"
+              },
+              {
+                "end": 61,
+                "start": 48,
+                "username": "shungleemain"
+              },
+              {
+                "end": 76,
+                "start": 68,
+                "username": "K1ku21_"
+              },
+              {
+                "end": 94,
+                "start": 81,
+                "username": "Tianxiao0502"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/akinoyo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/akinoyo",
+                "start": 0,
+                "url": "https://t.co/IopkqyzpO2"
+              }
+            ]
+          }
+        },
+        "id": "1567203042872926208",
+        "is_identity_verified": false,
+        "location": "偉大的天國",
+        "most_recent_tweet_id": "2112128386625921306",
+        "name": "AkiNoYo！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1567203042872926208/1775441828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040976214756843520/I0deaB8C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1238,
+          "following_count": 1132,
+          "like_count": 5858,
+          "listed_count": 1,
+          "media_count": 178,
+          "tweet_count": 1993
+        },
+        "url": "https://t.co/IopkqyzpO2",
+        "username": "Akinoyo_desu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-01-16T17:07:03.000Z",
+        "description": "無休止直至死去//生产日期2007.6.17//小证含糖//hrt🍥24.4.11//想变成更加可爱的女孩子喵💕//喜欢看书📖吃甜甜的糖🥺//同类互fo//出自制凝胶欢迎购买\n好姐姐❄️@Akinoyo_desu\n川@Echo_NoEncore",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 106,
+                "start": 93,
+                "username": "Akinoyo_desu"
+              },
+              {
+                "end": 122,
+                "start": 108,
+                "username": "Echo_NoEncore"
+              }
+            ]
+          }
+        },
+        "id": "1217855766167556096",
+        "is_identity_verified": false,
+        "location": "地靈殿",
+        "most_recent_tweet_id": "2112125406476464447",
+        "name": "村雨🐱🍥",
+        "pinned_tweet_id": "2046785270054617567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1217855766167556096/1776821850",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110786720379908096/w3Rzc9L-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 181,
+          "following_count": 143,
+          "like_count": 269,
+          "listed_count": 1,
+          "media_count": 33,
+          "tweet_count": 568
+        },
+        "url": "",
+        "username": "SummerTwT9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

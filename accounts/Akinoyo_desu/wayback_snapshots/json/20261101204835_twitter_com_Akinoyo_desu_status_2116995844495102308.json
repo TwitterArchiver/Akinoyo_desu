@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1567203042872926208",
+    "conversation_id": "2116995844495102308",
+    "created_at": "2026-11-01T20:48:35.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T21:48:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116995844495102308"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1733788632522338304",
+          "start": 3,
+          "username": "OP0024QWQ"
+        },
+        {
+          "end": 30,
+          "id": "1610934062549540865",
+          "start": 15,
+          "username": "qizhng30910419"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116995844495102308",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116969074597192055",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @OP0024QWQ: @qizhng30910419 我踏马真求你了，讨厌别人的善意能不能别出来恶心人啊，她妈的公共场合碰见你真是踩到屎了，恶心死了，吃点💩去吧，把那100给我，我他妈买俩假几把抽死你个脑瘫"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1567203042872926208",
+        "conversation_id": "2116995844495102308",
+        "created_at": "2026-11-01T20:48:35.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T21:48:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116995844495102308"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1733788632522338304",
+              "start": 3,
+              "username": "OP0024QWQ"
+            },
+            {
+              "end": 30,
+              "id": "1610934062549540865",
+              "start": 15,
+              "username": "qizhng30910419"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116995844495102308",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116969074597192055",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @OP0024QWQ: @qizhng30910419 我踏马真求你了，讨厌别人的善意能不能别出来恶心人啊，她妈的公共场合碰见你真是踩到屎了，恶心死了，吃点💩去吧，把那100给我，我他妈买俩假几把抽死你个脑瘫"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1733788632522338304",
+        "conversation_id": "2116915244237000789",
+        "created_at": "2026-11-01T19:02:13.000Z",
+        "display_text_range": [
+          16,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T20:02:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116969074597192055"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1610934062549540865",
+              "start": 0,
+              "username": "qizhng30910419"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116969074597192055",
+        "in_reply_to_user_id": "1610934062549540865",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 795,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116915244237000789",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qizhng30910419 我踏马真求你了，讨厌别人的善意能不能别出来恶心人啊，她妈的公共场合碰见你真是踩到屎了，恶心死了，吃点💩去吧，把那100给我，我他妈买俩假几把抽死你个脑瘫"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-06T17:28:25.000Z",
+        "description": "里帐@Aki_MountainE\n梨❤️@Eternal1uv9/@SummerTWT9\n聖 🍜@shungleemain /\n🍐宝宝 @K1ku21_ /\n晓 @Tianxiao0502",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 2,
+                "username": "Aki_MountainE"
+              },
+              {
+                "end": 32,
+                "start": 20,
+                "username": "Eternal1uv9"
+              },
+              {
+                "end": 44,
+                "start": 33,
+                "username": "SummerTWT9"
+              },
+              {
+                "end": 61,
+                "start": 48,
+                "username": "shungleemain"
+              },
+              {
+                "end": 76,
+                "start": 68,
+                "username": "K1ku21_"
+              },
+              {
+                "end": 94,
+                "start": 81,
+                "username": "Tianxiao0502"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/akinoyo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/akinoyo",
+                "start": 0,
+                "url": "https://t.co/IopkqyzpO2"
+              }
+            ]
+          }
+        },
+        "id": "1567203042872926208",
+        "is_identity_verified": false,
+        "location": "偉大的天國",
+        "most_recent_tweet_id": "2116995844495102308",
+        "name": "AkiNoYo！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1567203042872926208/1775441828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040976214756843520/I0deaB8C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1252,
+          "following_count": 1135,
+          "like_count": 5924,
+          "listed_count": 1,
+          "media_count": 179,
+          "tweet_count": 2014
+        },
+        "url": "https://t.co/IopkqyzpO2",
+        "username": "Akinoyo_desu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-10T10:00:13.000Z",
+        "description": "嘻嘻",
+        "id": "1733788632522338304",
+        "is_identity_verified": false,
+        "location": "河南郑州",
+        "most_recent_tweet_id": "2116969074597192055",
+        "name": "𫝜口搂搂",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1733788632522338304/1708044479",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1834148316952846336/VG-KCUn9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 38,
+          "like_count": 204,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 53
+        },
+        "url": "",
+        "username": "OP0024QWQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-05T09:40:23.000Z",
+        "description": "沉迷幻想，逃避现实",
+        "id": "1610934062549540865",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116916085975036384",
+        "name": "Tyou",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1610934062549540865/1707877438",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115107347580530688/vQRnUZNZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 58,
+          "like_count": 468,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 95
+        },
+        "url": "",
+        "username": "qizhng30910419",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

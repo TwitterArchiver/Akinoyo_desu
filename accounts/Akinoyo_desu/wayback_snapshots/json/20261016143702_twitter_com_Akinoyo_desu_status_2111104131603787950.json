@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1567203042872926208",
+    "conversation_id": "2111104131603787950",
+    "created_at": "2026-10-16T14:37:02.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T15:37:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111104131603787950"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/psychoactiveda…",
+          "end": 44,
+          "expanded_url": "https://twitter.com/psychoactiveday/status/2111097415684231598",
+          "start": 21,
+          "url": "https://t.co/OX8DeSdA9m"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111104131603787950",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111097415684231598",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "😭😭😭椎名一直是一个很好的人啊……\n晚安 https://t.co/OX8DeSdA9m"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2532,
+        "media_key": "3_2111097399506862081",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUwf5lfbgAEg6in.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1567203042872926208",
+        "conversation_id": "2111104131603787950",
+        "created_at": "2026-10-16T14:37:02.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T15:37:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111104131603787950"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/psychoactiveda…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/psychoactiveday/status/2111097415684231598",
+              "start": 21,
+              "url": "https://t.co/OX8DeSdA9m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111104131603787950",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111097415684231598",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "😭😭😭椎名一直是一个很好的人啊……\n晚安 https://t.co/OX8DeSdA9m"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111097399506862081"
+          ]
+        },
+        "author_id": "2060021902698287104",
+        "conversation_id": "2111097415684231598",
+        "created_at": "2026-10-16T14:10:20.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T15:10:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111097415684231598"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sZx5fvHD1l",
+              "end": 176,
+              "expanded_url": "https://x.com/Psychoactiveday/status/2111097415684231598/photo/1",
+              "media_key": "3_2111097399506862081",
+              "start": 153,
+              "url": "https://t.co/sZx5fvHD1l"
+            },
+            {
+              "display_url": "x.com/Overdose_Rx/st…",
+              "end": 200,
+              "expanded_url": "https://twitter.com/Overdose_Rx/status/2110375400828514644",
+              "start": 177,
+              "url": "https://t.co/Ax09rPPwfI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111097415684231598",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111097399506862081"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 35,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110375400828514644",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哎，要是当时看了tg就好了\n当时正在建设网站，虽然我开了VPN但是是tw的tg通知不到我\n虽然也可能改变不了什么吧，\n不知道吃了多少吃了什么，\n两天了没有消息应该已经\n逝者安息，死者为大，以此贴纪念这位未满18的青年，他的存在是有意义的，他只是比别人快一点走到了人生大结局，对他来说也许是happyend https://t.co/sZx5fvHD1l https://t.co/Ax09rPPwfI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-06T17:28:25.000Z",
+        "description": "里帐@Aki_MountainE\n梨❤️@Eternal1uv9/@SummerTWT9\n聖 🍜@shungleemain /\n🍐宝宝 @K1ku21_ /\n晓 @Tianxiao0502",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 2,
+                "username": "Aki_MountainE"
+              },
+              {
+                "end": 32,
+                "start": 20,
+                "username": "Eternal1uv9"
+              },
+              {
+                "end": 44,
+                "start": 33,
+                "username": "SummerTWT9"
+              },
+              {
+                "end": 61,
+                "start": 48,
+                "username": "shungleemain"
+              },
+              {
+                "end": 76,
+                "start": 68,
+                "username": "K1ku21_"
+              },
+              {
+                "end": 94,
+                "start": 81,
+                "username": "Tianxiao0502"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/akinoyo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/akinoyo",
+                "start": 0,
+                "url": "https://t.co/IopkqyzpO2"
+              }
+            ]
+          }
+        },
+        "id": "1567203042872926208",
+        "is_identity_verified": false,
+        "location": "偉大的天國",
+        "most_recent_tweet_id": "2111104131603787950",
+        "name": "AkiNoYo！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1567203042872926208/1775441828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040976214756843520/I0deaB8C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1233,
+          "following_count": 1128,
+          "like_count": 5837,
+          "listed_count": 1,
+          "media_count": 178,
+          "tweet_count": 1981
+        },
+        "url": "https://t.co/IopkqyzpO2",
+        "username": "Akinoyo_desu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-28T15:40:04.000Z",
+        "description": "📩 报告投稿、纠错与合作请私信。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "psychoactive.day",
+                "end": 23,
+                "expanded_url": "http://psychoactive.day",
+                "start": 0,
+                "url": "https://t.co/7HdMcfLcxM"
+              }
+            ]
+          }
+        },
+        "id": "2060021902698287104",
+        "is_identity_verified": false,
+        "location": "Chuo-ku, Tokyo",
+        "most_recent_tweet_id": "2111100492495634554",
+        "name": "PAW",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060021902698287104/1780016980",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060422952122978305/q2xZzfjI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 378,
+          "following_count": 23,
+          "like_count": 49,
+          "listed_count": 1,
+          "media_count": 4,
+          "tweet_count": 31
+        },
+        "url": "https://t.co/7HdMcfLcxM",
+        "username": "Psychoactiveday",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

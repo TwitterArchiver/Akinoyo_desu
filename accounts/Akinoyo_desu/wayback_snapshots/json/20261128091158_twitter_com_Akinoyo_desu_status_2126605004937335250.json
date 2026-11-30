@@ -1,0 +1,469 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1567203042872926208",
+    "conversation_id": "2125280567214358534",
+    "created_at": "2026-11-28T09:11:58.000Z",
+    "display_text_range": [
+      62,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T10:11:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126605004937335250"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2085609053917777921",
+          "start": 0,
+          "username": "j1m1_11"
+        },
+        {
+          "end": 25,
+          "id": "2033892007937249284",
+          "start": 9,
+          "username": "Overdose_Aether"
+        },
+        {
+          "end": 39,
+          "id": "1270732987009626112",
+          "start": 26,
+          "username": "den_shopping"
+        },
+        {
+          "end": 47,
+          "id": "1291704894211186689",
+          "start": 40,
+          "username": "AZLXY1"
+        },
+        {
+          "end": 61,
+          "id": "1927827236872409090",
+          "start": 48,
+          "username": "mychoice0402"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126605004937335250",
+    "in_reply_to_user_id": "2085609053917777921",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126321093166407734",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@j1m1_11 @Overdose_Aether @den_shopping @AZLXY1 @mychoice0402 我想吃喵"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1567203042872926208",
+        "conversation_id": "2125280567214358534",
+        "created_at": "2026-11-28T09:11:58.000Z",
+        "display_text_range": [
+          62,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T10:11:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126605004937335250"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2085609053917777921",
+              "start": 0,
+              "username": "j1m1_11"
+            },
+            {
+              "end": 25,
+              "id": "2033892007937249284",
+              "start": 9,
+              "username": "Overdose_Aether"
+            },
+            {
+              "end": 39,
+              "id": "1270732987009626112",
+              "start": 26,
+              "username": "den_shopping"
+            },
+            {
+              "end": 47,
+              "id": "1291704894211186689",
+              "start": 40,
+              "username": "AZLXY1"
+            },
+            {
+              "end": 61,
+              "id": "1927827236872409090",
+              "start": 48,
+              "username": "mychoice0402"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126605004937335250",
+        "in_reply_to_user_id": "2085609053917777921",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126321093166407734",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@j1m1_11 @Overdose_Aether @den_shopping @AZLXY1 @mychoice0402 我想吃喵"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2085609053917777921",
+        "conversation_id": "2125280567214358534",
+        "created_at": "2026-11-27T14:23:48.000Z",
+        "display_text_range": [
+          67,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T15:23:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126321093166407734"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1567203042872926208",
+              "start": 0,
+              "username": "Akinoyo_desu"
+            },
+            {
+              "end": 30,
+              "id": "2033892007937249284",
+              "start": 14,
+              "username": "Overdose_Aether"
+            },
+            {
+              "end": 44,
+              "id": "1270732987009626112",
+              "start": 31,
+              "username": "den_shopping"
+            },
+            {
+              "end": 52,
+              "id": "1291704894211186689",
+              "start": 45,
+              "username": "AZLXY1"
+            },
+            {
+              "end": 66,
+              "id": "1927827236872409090",
+              "start": 53,
+              "username": "mychoice0402"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126321093166407734",
+        "in_reply_to_user_id": "1567203042872926208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 23,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125288987841704299",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Akinoyo_desu @Overdose_Aether @den_shopping @AZLXY1 @mychoice0402 不是akinoyo让你吃了吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-06T17:28:25.000Z",
+        "description": "里帐@Aki_MountainE\n梨❤️@Eternal1uv9/@SummerTWT9\n聖 🍜@shungleemain /\n🍐宝宝 @K1ku21_ /\n渡斯特川🚣‍♂️ @Echo_NoEncore /\n晓 @Tianxiao0502",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 2,
+                "username": "Aki_MountainE"
+              },
+              {
+                "end": 32,
+                "start": 20,
+                "username": "Eternal1uv9"
+              },
+              {
+                "end": 44,
+                "start": 33,
+                "username": "SummerTWT9"
+              },
+              {
+                "end": 61,
+                "start": 48,
+                "username": "shungleemain"
+              },
+              {
+                "end": 76,
+                "start": 68,
+                "username": "K1ku21_"
+              },
+              {
+                "end": 102,
+                "start": 88,
+                "username": "Echo_NoEncore"
+              },
+              {
+                "end": 120,
+                "start": 107,
+                "username": "Tianxiao0502"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/akinoyo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/akinoyo",
+                "start": 0,
+                "url": "https://t.co/IopkqyzpO2"
+              }
+            ]
+          }
+        },
+        "id": "1567203042872926208",
+        "is_identity_verified": false,
+        "location": "偉大的天國",
+        "most_recent_tweet_id": "2126605004937335250",
+        "name": "AkiNoYo！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1567203042872926208/1775441828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040976214756843520/I0deaB8C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1279,
+          "following_count": 1189,
+          "like_count": 6191,
+          "listed_count": 2,
+          "media_count": 180,
+          "tweet_count": 2071
+        },
+        "url": "https://t.co/IopkqyzpO2",
+        "username": "Akinoyo_desu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-07T06:09:56.000Z",
+        "description": "宇宙冷漠/地雷系/社会障害",
+        "id": "2085609053917777921",
+        "is_identity_verified": false,
+        "location": "Amsterdam, The Netherlands",
+        "most_recent_tweet_id": "2126321093166407734",
+        "name": "叽米",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085609053917777921/1786083502",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124857869048913920/R3LkRoa9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 104,
+          "following_count": 169,
+          "like_count": 891,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 316
+        },
+        "url": "",
+        "username": "j1m1_11",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-17T13:04:15.000Z",
+        "description": "小糖铺子，分享好吃的糖🍬 tg分享频道https://t.co/oEbYzOtKnL",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/AetherLAB01",
+                "end": 42,
+                "expanded_url": "https://t.me/AetherLAB01",
+                "start": 19,
+                "url": "https://t.co/oEbYzOtKnL"
+              }
+            ]
+          }
+        },
+        "id": "2033892007937249284",
+        "is_identity_verified": false,
+        "location": "Carina",
+        "most_recent_tweet_id": "2126304964750528953",
+        "name": "⚛️Aether 🅻🅰🅱🍬",
+        "pinned_tweet_id": "2112900223286804966",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033892007937249284/1782409141",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070200170030215168/CGg-EHDq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 528,
+          "following_count": 89,
+          "like_count": 179,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 138
+        },
+        "url": "",
+        "username": "Overdose_Aether",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-10T15:02:40.000Z",
+        "description": "自由🗳️平等🚩博爱🏳️‍🌈🇺🇳\n爱人类，爱一切\n左翼自由主义者🚩\n喜欢摇滚，哲学，文学和温和的药物",
+        "id": "1270732987009626112",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126197533538209964",
+        "name": "幸运菲林LuckyFilm👀",
+        "pinned_tweet_id": "1609982992004546561",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1270732987009626112/1704390992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1742966998315982852/-TCYdP9q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 143,
+          "like_count": 145,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 134
+        },
+        "url": "",
+        "username": "den_shopping",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-07T11:57:12.000Z",
+        "description": "Chinese,like playing video games and watching Japanese animeゲームとアニメが好きです、よろしく\n想要积极生活但发现自己是烂人，总之尽力在积极生活了\n自伤od药物滥用存在，无性恋倾向（有浪漫倾向）可以的话请fo我喵 ฅ^•ω•^ฅ\n总之会发很多碎碎念和药物",
+        "id": "1291704894211186689",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126501557659394414",
+        "name": "Arin 是一条咸鱼(ฅ˘꒳˘ฅ)",
+        "pinned_tweet_id": "2025236333711818830",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1291704894211186689/1771217329",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023257481158524929/zAqGcXHH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 717,
+          "following_count": 991,
+          "like_count": 3021,
+          "listed_count": 1,
+          "media_count": 210,
+          "tweet_count": 3464
+        },
+        "url": "",
+        "username": "AZLXY1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-28T20:40:15.000Z",
+        "description": "小香 | 碎碎念账号 查成分互fo \n不接爸爸活不线下不卖不聊扫再发这种给我的都死\n我的宝宝妈妈医生sitter老师@L1NN011",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 58,
+                "username": "L1NN011"
+              }
+            ]
+          }
+        },
+        "id": "1927827236872409090",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126600097765159249",
+        "name": "__pluviophile",
+        "pinned_tweet_id": "2117487212799652282",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1927827236872409090/1792701338",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119918619035590656/3RKfs-0H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 341,
+          "following_count": 260,
+          "like_count": 2270,
+          "listed_count": 2,
+          "media_count": 150,
+          "tweet_count": 2632
+        },
+        "url": "",
+        "username": "mychoice0402",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

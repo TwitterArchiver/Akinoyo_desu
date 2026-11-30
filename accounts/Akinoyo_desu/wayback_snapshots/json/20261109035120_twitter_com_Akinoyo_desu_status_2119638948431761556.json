@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1567203042872926208",
+    "conversation_id": "2119638948431761556",
+    "created_at": "2026-11-09T03:51:20.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T04:51:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119638948431761556"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1792158516096180224",
+          "start": 3,
+          "username": "Dr_Duckter"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119638948431761556",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119628087151518161",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Dr_Duckter: 🚨 关于剥夺李相赫（Faker）全部荣誉及历史地位的正式通知\n\n英雄联盟全球电竞荣誉清算委员会〔2026〕第001号…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1567203042872926208",
+        "conversation_id": "2119638948431761556",
+        "created_at": "2026-11-09T03:51:20.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T04:51:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119638948431761556"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1792158516096180224",
+              "start": 3,
+              "username": "Dr_Duckter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119638948431761556",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119628087151518161",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Dr_Duckter: 🚨 关于剥夺李相赫（Faker）全部荣誉及历史地位的正式通知\n\n英雄联盟全球电竞荣誉清算委员会〔2026〕第001号…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1792158516096180224",
+        "conversation_id": "2119628087151518161",
+        "created_at": "2026-11-09T03:08:11.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T04:08:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119628087151518161"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119628087151518161",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "🚨 关于剥夺李相赫（Faker）全部荣誉及历史地位的正式通知\n\n英雄联盟全球电竞荣誉清算委员会〔2026〕第001号\n\n鉴于T1战队在全球总决赛淘汰赛中不敌LPL赛区战队BLG，严重损害了其所谓“英雄联盟历史第一人”的权威性，经LPL全体观众、抗韩中年人及各大直播间弹幕联合研究，现决定对李相赫（游戏ID：Faker）同志作出如下处理：\n\n一、剥夺全部世界赛荣誉\n\n1. 取消2013年S3全球总决赛冠军\n2. 取消2015年S5全球总决赛冠军\n3. 取消2016年S6全球总决赛冠军\n4. 取消2023年S13全球总决赛冠军\n5. 取消2024年S14全球总决赛冠军\n6. 取消2025年S15全球总决赛冠军\n7. 取消2016年全球总决赛FMVP\n8. 取消2024年全球总决赛FMVP\n\n二、剥夺全部MSI荣誉\n\n9. 取消2016年MSI季中冠军赛冠军\n10. 取消2017年MSI季中冠军赛冠军\n11. 取消2016年MSI MVP\n\n三、剥夺全部LCK联赛冠军\n\n12. 取消2013年OGN夏季赛冠军\n13. 取消2014年OGN冬季赛冠军\n14. 取消2015年LCK春季赛冠军\n15. 取消2015年LCK夏季赛冠军\n16. 取消2016年LCK春季赛冠军\n17. 取消2017年LCK春季赛冠军\n18. 取消2019年LCK春季赛冠军\n19. 取消2019年LCK夏季赛冠军\n20. 取消2020年LCK春季赛冠军\n21. 取消2022年LCK春季赛冠军\n\n处理意见：十座联赛冠军全部作废。考虑到LCK赛区长期存在Faker参赛的情况，相关赛事竞技含金量有待重新评估。\n\n四、剥夺其他国际及杯赛荣誉\n\n22. 取消2016年IEM世界总决赛冠军\n23. 取消2019年洲际系列赛冠军\n24. 取消2024年电竞世界杯冠军\n25. 取消2024年电竞世界杯MVP\n26. 取消2025年KeSPA杯冠军\n27. 取消2014年NLB夏季赛冠军\n\n处理意见：不管大杯小杯、金杯银杯，凡是李相赫拿过的杯，全部视为水杯。\n\n五、剥夺国家队及个人荣誉\n\n28. 取消杭州亚运会英雄联盟项目金牌荣誉\n29. 取消2026年亚运会英雄联盟项目金牌荣誉\n30. 取消2017年TGA年度最佳电竞选手\n31. 取消2023年TGA年度最佳电竞选手\n32. 取消2024年TGA年度最佳电竞选手\n33. 取消2023年电竞大奖年度PC选手\n34. 取消2024年电竞大奖年度PC选手\n35. 取消2025年电竞大奖十年最佳PC选手\n36. 取消2023年LCK年度最佳选手\n37. 取消2024年LCK年度最佳选手\n38. 取消2023年LCK年度最佳中单\n39. 取消2024年LCK年度最佳中单\n40. 取消历年OGN、LCK常规赛MVP、最佳阵容及其他个人奖项\n41. 撤销2024年英雄联盟传奇殿堂首位入选者身份\n42. 撤销2026年韩国体育勋章青龙章相关荣誉"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 167,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "🚨 关于剥夺李相赫（Faker）全部荣誉及历史地位的正式通知\n\n英雄联盟全球电竞荣誉清算委员会〔2026〕第001号"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-06T17:28:25.000Z",
+        "description": "里帐@Aki_MountainE\n梨❤️@Eternal1uv9/@SummerTWT9\n聖 🍜@shungleemain /\n🍐宝宝 @K1ku21_ /\n晓 @Tianxiao0502",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 2,
+                "username": "Aki_MountainE"
+              },
+              {
+                "end": 32,
+                "start": 20,
+                "username": "Eternal1uv9"
+              },
+              {
+                "end": 44,
+                "start": 33,
+                "username": "SummerTWT9"
+              },
+              {
+                "end": 61,
+                "start": 48,
+                "username": "shungleemain"
+              },
+              {
+                "end": 76,
+                "start": 68,
+                "username": "K1ku21_"
+              },
+              {
+                "end": 94,
+                "start": 81,
+                "username": "Tianxiao0502"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/akinoyo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/akinoyo",
+                "start": 0,
+                "url": "https://t.co/IopkqyzpO2"
+              }
+            ]
+          }
+        },
+        "id": "1567203042872926208",
+        "is_identity_verified": false,
+        "location": "偉大的天國",
+        "most_recent_tweet_id": "2119638948431761556",
+        "name": "AkiNoYo！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1567203042872926208/1775441828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040976214756843520/I0deaB8C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1255,
+          "following_count": 1139,
+          "like_count": 5986,
+          "listed_count": 1,
+          "media_count": 180,
+          "tweet_count": 2034
+        },
+        "url": "https://t.co/IopkqyzpO2",
+        "username": "Akinoyo_desu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-19T11:41:14.000Z",
+        "description": "@Dr__Duckter  \nIns : @DrDuckter \nX @DrDuckter 与推特该帐号无关\nhttps://t.co/r0SBgvXf6s\n\ndrduckter@proton.me\n\n我是支那猪😁😁😁",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 0,
+                "username": "Dr__Duckter"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "DrDuckter"
+              },
+              {
+                "end": 45,
+                "start": 35,
+                "username": "DrDuckter"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "threads.com/@dr_duckter",
+                "end": 78,
+                "expanded_url": "https://www.threads.com/@dr_duckter",
+                "start": 55,
+                "url": "https://t.co/r0SBgvXf6s"
+              }
+            ]
+          }
+        },
+        "id": "1792158516096180224",
+        "is_identity_verified": false,
+        "location": "距离你89.64公里",
+        "most_recent_tweet_id": "2119628087151518161",
+        "name": "Dr Ducky Drizzy Duckter Duckworth DingDongji",
+        "pinned_tweet_id": "2115381128857104730",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1792158516096180224/1786649221",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087984285471129600/8KLhAQjv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2178,
+          "following_count": 1261,
+          "like_count": 23898,
+          "listed_count": 25,
+          "media_count": 741,
+          "tweet_count": 3414
+        },
+        "url": "",
+        "username": "Dr_Duckter",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

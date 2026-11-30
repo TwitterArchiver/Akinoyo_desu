@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1567203042872926208",
+    "conversation_id": "2119608436090654940",
+    "created_at": "2026-11-09T02:05:14.000Z",
+    "display_text_range": [
+      10,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T03:05:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119612246263501047"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1911958757313290240",
+          "start": 0,
+          "username": "fof0fadi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119612246263501047",
+    "in_reply_to_user_id": "1911958757313290240",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119608436090654940",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fof0fadi 显然我们已经不在主宇宙了，我们现在要做的事情是找到时间宝石，回到正确的时间线"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1567203042872926208",
+        "conversation_id": "2119608436090654940",
+        "created_at": "2026-11-09T02:05:14.000Z",
+        "display_text_range": [
+          10,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T03:05:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119612246263501047"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1911958757313290240",
+              "start": 0,
+              "username": "fof0fadi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119612246263501047",
+        "in_reply_to_user_id": "1911958757313290240",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119608436090654940",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fof0fadi 显然我们已经不在主宇宙了，我们现在要做的事情是找到时间宝石，回到正确的时间线"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1911958757313290240",
+        "conversation_id": "2119608436090654940",
+        "created_at": "2026-11-09T01:50:06.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T02:50:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119608436090654940"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119608436090654940",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 154,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "你们不觉得恐怖吗，今年Niko有了major，凯恩拿了金球，chovy进了决赛，faker bo5输了lpl，这个世界已经不对了，你们却还只关注比赛。。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-06T17:28:25.000Z",
+        "description": "里帐@Aki_MountainE\n梨❤️@Eternal1uv9/@SummerTWT9\n聖 🍜@shungleemain /\n🍐宝宝 @K1ku21_ /\n晓 @Tianxiao0502",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 2,
+                "username": "Aki_MountainE"
+              },
+              {
+                "end": 32,
+                "start": 20,
+                "username": "Eternal1uv9"
+              },
+              {
+                "end": 44,
+                "start": 33,
+                "username": "SummerTWT9"
+              },
+              {
+                "end": 61,
+                "start": 48,
+                "username": "shungleemain"
+              },
+              {
+                "end": 76,
+                "start": 68,
+                "username": "K1ku21_"
+              },
+              {
+                "end": 94,
+                "start": 81,
+                "username": "Tianxiao0502"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/akinoyo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/akinoyo",
+                "start": 0,
+                "url": "https://t.co/IopkqyzpO2"
+              }
+            ]
+          }
+        },
+        "id": "1567203042872926208",
+        "is_identity_verified": false,
+        "location": "偉大的天國",
+        "most_recent_tweet_id": "2119612246263501047",
+        "name": "AkiNoYo！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1567203042872926208/1775441828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040976214756843520/I0deaB8C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1255,
+          "following_count": 1139,
+          "like_count": 5982,
+          "listed_count": 1,
+          "media_count": 180,
+          "tweet_count": 2030
+        },
+        "url": "https://t.co/IopkqyzpO2",
+        "username": "Akinoyo_desu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-15T01:44:37.000Z",
+        "description": "CS2+Valorant noob player\nmouz cs fan/faze cs+100T val/cs enjoyer\nmachineWJQ big fan",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "steamcommunity.com/profiles/76561…",
+                "end": 23,
+                "expanded_url": "https://steamcommunity.com/profiles/76561199328380467/",
+                "start": 0,
+                "url": "https://t.co/X8b9BSrO9f"
+              }
+            ]
+          }
+        },
+        "id": "1911958757313290240",
+        "is_identity_verified": false,
+        "location": "jersey club",
+        "most_recent_tweet_id": "2119609955833774183",
+        "name": "torzsi no1 fan",
+        "pinned_tweet_id": "2115230934811435280",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1911958757313290240/1793840134",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112391616619302912/XMndYWtP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 153,
+          "following_count": 799,
+          "like_count": 20275,
+          "listed_count": 0,
+          "media_count": 73,
+          "tweet_count": 2621
+        },
+        "url": "https://t.co/X8b9BSrO9f",
+        "username": "fof0fadi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

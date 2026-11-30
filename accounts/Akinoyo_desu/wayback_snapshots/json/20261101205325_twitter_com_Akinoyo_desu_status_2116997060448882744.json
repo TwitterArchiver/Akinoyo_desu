@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116997055138922497"
+      ]
+    },
+    "author_id": "1567203042872926208",
+    "conversation_id": "2116997060448882744",
+    "created_at": "2026-11-01T20:53:25.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T21:53:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116997060448882744"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/AG6Qp7iDfs",
+          "end": 23,
+          "expanded_url": "https://x.com/Akinoyo_desu/status/2116997060448882744/photo/1",
+          "media_key": "3_2116997055138922497",
+          "start": 0,
+          "url": "https://t.co/AG6Qp7iDfs"
+        },
+        {
+          "display_url": "x.com/qizhng30910419…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/qizhng30910419/status/2116915244237000789",
+          "start": 24,
+          "url": "https://t.co/lKOvtvagZo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116997060448882744",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2116997055138922497"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116915244237000789",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/AG6Qp7iDfs https://t.co/lKOvtvagZo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1210,
+        "media_key": "3_2116997055138922497",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWEVmvYagAEkyEd.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116997055138922497"
+          ]
+        },
+        "author_id": "1567203042872926208",
+        "conversation_id": "2116997060448882744",
+        "created_at": "2026-11-01T20:53:25.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T21:53:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116997060448882744"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AG6Qp7iDfs",
+              "end": 23,
+              "expanded_url": "https://x.com/Akinoyo_desu/status/2116997060448882744/photo/1",
+              "media_key": "3_2116997055138922497",
+              "start": 0,
+              "url": "https://t.co/AG6Qp7iDfs"
+            },
+            {
+              "display_url": "x.com/qizhng30910419…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/qizhng30910419/status/2116915244237000789",
+              "start": 24,
+              "url": "https://t.co/lKOvtvagZo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116997060448882744",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2116997055138922497"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116915244237000789",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/AG6Qp7iDfs https://t.co/lKOvtvagZo"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1610934062549540865",
+        "conversation_id": "2116915244237000789",
+        "created_at": "2026-11-01T15:28:19.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:28:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116915244237000789"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116915244237000789",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 22469,
+          "like_count": 61,
+          "quote_count": 3,
+          "reply_count": 92,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我有时很讨厌别人的善意，之前晚上在路边蜷缩着哭，有辆车开过来灯一直照我，我抬起头一个30岁左右的男人，他问我怎么回事，我就说我难受不想活，然后我在他车上止不住的哭，他就抱着我说很心疼我，带着我买了很多东西，把我劝回家前又给了我100，但我真的好不喜欢莫名好恶心，我感觉我被侮辱了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-06T17:28:25.000Z",
+        "description": "里帐@Aki_MountainE\n梨❤️@Eternal1uv9/@SummerTWT9\n聖 🍜@shungleemain /\n🍐宝宝 @K1ku21_ /\n晓 @Tianxiao0502",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 2,
+                "username": "Aki_MountainE"
+              },
+              {
+                "end": 32,
+                "start": 20,
+                "username": "Eternal1uv9"
+              },
+              {
+                "end": 44,
+                "start": 33,
+                "username": "SummerTWT9"
+              },
+              {
+                "end": 61,
+                "start": 48,
+                "username": "shungleemain"
+              },
+              {
+                "end": 76,
+                "start": 68,
+                "username": "K1ku21_"
+              },
+              {
+                "end": 94,
+                "start": 81,
+                "username": "Tianxiao0502"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/akinoyo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/akinoyo",
+                "start": 0,
+                "url": "https://t.co/IopkqyzpO2"
+              }
+            ]
+          }
+        },
+        "id": "1567203042872926208",
+        "is_identity_verified": false,
+        "location": "偉大的天國",
+        "most_recent_tweet_id": "2116997060448882744",
+        "name": "AkiNoYo！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1567203042872926208/1775441828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040976214756843520/I0deaB8C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1252,
+          "following_count": 1135,
+          "like_count": 5925,
+          "listed_count": 1,
+          "media_count": 180,
+          "tweet_count": 2016
+        },
+        "url": "https://t.co/IopkqyzpO2",
+        "username": "Akinoyo_desu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-05T09:40:23.000Z",
+        "description": "沉迷幻想，逃避现实",
+        "id": "1610934062549540865",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116916085975036384",
+        "name": "Tyou",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1610934062549540865/1707877438",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115107347580530688/vQRnUZNZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 58,
+          "like_count": 468,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 95
+        },
+        "url": "",
+        "username": "qizhng30910419",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

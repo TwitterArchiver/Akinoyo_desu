@@ -1,0 +1,366 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1567203042872926208",
+    "conversation_id": "2121290473084272893",
+    "created_at": "2026-11-13T18:33:36.000Z",
+    "display_text_range": [
+      41,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T19:33:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121310527527985334"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2110788122237931520",
+          "start": 0,
+          "username": "Echo_NoEncore"
+        },
+        {
+          "end": 23,
+          "id": "1808535836247609347",
+          "start": 15,
+          "username": "YuBanTV"
+        },
+        {
+          "end": 40,
+          "id": "1570754042590285825",
+          "start": 24,
+          "username": "_ShadowTwilight"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121310527527985334",
+    "in_reply_to_user_id": "2110788122237931520",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121290473084272893",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Echo_NoEncore @YuBanTV @_ShadowTwilight 👍🏿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1567203042872926208",
+        "conversation_id": "2121290473084272893",
+        "created_at": "2026-11-13T18:33:36.000Z",
+        "display_text_range": [
+          41,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T19:33:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121310527527985334"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2110788122237931520",
+              "start": 0,
+              "username": "Echo_NoEncore"
+            },
+            {
+              "end": 23,
+              "id": "1808535836247609347",
+              "start": 15,
+              "username": "YuBanTV"
+            },
+            {
+              "end": 40,
+              "id": "1570754042590285825",
+              "start": 24,
+              "username": "_ShadowTwilight"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121310527527985334",
+        "in_reply_to_user_id": "2110788122237931520",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121290473084272893",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Echo_NoEncore @YuBanTV @_ShadowTwilight 👍🏿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110788122237931520",
+        "conversation_id": "2121290473084272893",
+        "created_at": "2026-11-13T17:13:55.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T18:13:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121290473084272893"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1808535836247609347",
+              "start": 0,
+              "username": "YuBanTV"
+            },
+            {
+              "end": 25,
+              "id": "1570754042590285825",
+              "start": 9,
+              "username": "_ShadowTwilight"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121290473084272893",
+        "in_reply_to_user_id": "1808535836247609347",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@YuBanTV @_ShadowTwilight  两傻逼"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-06T17:28:25.000Z",
+        "description": "里帐@Aki_MountainE\n梨❤️@Eternal1uv9/@SummerTWT9\n聖 🍜@shungleemain /\n🍐宝宝 @K1ku21_ /\n晓 @Tianxiao0502",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 2,
+                "username": "Aki_MountainE"
+              },
+              {
+                "end": 32,
+                "start": 20,
+                "username": "Eternal1uv9"
+              },
+              {
+                "end": 44,
+                "start": 33,
+                "username": "SummerTWT9"
+              },
+              {
+                "end": 61,
+                "start": 48,
+                "username": "shungleemain"
+              },
+              {
+                "end": 76,
+                "start": 68,
+                "username": "K1ku21_"
+              },
+              {
+                "end": 94,
+                "start": 81,
+                "username": "Tianxiao0502"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/akinoyo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/akinoyo",
+                "start": 0,
+                "url": "https://t.co/IopkqyzpO2"
+              }
+            ]
+          }
+        },
+        "id": "1567203042872926208",
+        "is_identity_verified": false,
+        "location": "偉大的天國",
+        "most_recent_tweet_id": "2121310527527985334",
+        "name": "AkiNoYo！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1567203042872926208/1775441828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040976214756843520/I0deaB8C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1270,
+          "following_count": 1151,
+          "like_count": 6049,
+          "listed_count": 1,
+          "media_count": 180,
+          "tweet_count": 2046
+        },
+        "url": "https://t.co/IopkqyzpO2",
+        "username": "Akinoyo_desu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-15T17:42:53.000Z",
+        "description": "不用在意｜只是回声.\n\n🕊️：@SummerTwT9",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 15,
+                "username": "SummerTwT9"
+              }
+            ]
+          }
+        },
+        "id": "2110788122237931520",
+        "is_identity_verified": false,
+        "location": "Where do we go",
+        "most_recent_tweet_id": "2121291005718880501",
+        "name": "Echo1404",
+        "pinned_tweet_id": "2112175348268114264",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110788122237931520/1792086668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113290758761717760/WmPwX7e6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26,
+          "following_count": 80,
+          "like_count": 548,
+          "listed_count": 0,
+          "media_count": 41,
+          "tweet_count": 419
+        },
+        "url": "",
+        "username": "Echo_NoEncore",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-03T16:18:45.000Z",
+        "description": "Chinese（TaiWan)/English /Japanese/ Cantonese/公民記者（休假中）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "psydrugs.org",
+                "end": 23,
+                "expanded_url": "http://psydrugs.org",
+                "start": 0,
+                "url": "https://t.co/eeb205XMJw"
+              }
+            ]
+          }
+        },
+        "id": "1808535836247609347",
+        "is_identity_verified": false,
+        "location": "Tainan City, Taiwan",
+        "most_recent_tweet_id": "2121291695849640222",
+        "name": "尼季顺顺卡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1808535836247609347/1721098112",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121250883233357824/VvmqcjU1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 842,
+          "following_count": 927,
+          "like_count": 5987,
+          "listed_count": 2,
+          "media_count": 47,
+          "tweet_count": 1318
+        },
+        "url": "https://t.co/eeb205XMJw",
+        "username": "YuBanTV",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-16T12:38:51.000Z",
+        "description": "09//自由与和平//欢迎聊天//游戏菜b//\nF1//铁路航空//OD//键盘手//数码//ACGN//互fo//\n\n——愛をください",
+        "id": "1570754042590285825",
+        "is_identity_verified": false,
+        "location": "银河",
+        "most_recent_tweet_id": "2121292443052355781",
+        "name": "紗千鳶",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1570754042590285825/1772998415",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025987018820628480/sjVUqfNV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 194,
+          "following_count": 239,
+          "like_count": 2035,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 1564
+        },
+        "url": "",
+        "username": "_ShadowTwilight",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

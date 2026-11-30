@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1567203042872926208",
+    "conversation_id": "2119628062304461227",
+    "created_at": "2026-11-09T03:08:05.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T04:08:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119628062304461227"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "768762843076321281",
+          "start": 3,
+          "username": "lazzzy_42"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119628062304461227",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119596971677917292",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lazzzy_42: 老黄出轨，我的理解是\n\n东方人的根最后还是想插回东方人的洞里\n\n这也算是一种归根吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1567203042872926208",
+        "conversation_id": "2119628062304461227",
+        "created_at": "2026-11-09T03:08:05.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T04:08:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119628062304461227"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "768762843076321281",
+              "start": 3,
+              "username": "lazzzy_42"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119628062304461227",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119596971677917292",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lazzzy_42: 老黄出轨，我的理解是\n\n东方人的根最后还是想插回东方人的洞里\n\n这也算是一种归根吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "768762843076321281",
+        "conversation_id": "2119596971677917292",
+        "created_at": "2026-11-09T01:04:32.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T02:04:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119596971677917292"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119596971677917292",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 27592,
+          "like_count": 276,
+          "quote_count": 2,
+          "reply_count": 71,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "老黄出轨，我的理解是\n\n东方人的根最后还是想插回东方人的洞里\n\n这也算是一种归根吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-06T17:28:25.000Z",
+        "description": "里帐@Aki_MountainE\n梨❤️@Eternal1uv9/@SummerTWT9\n聖 🍜@shungleemain /\n🍐宝宝 @K1ku21_ /\n晓 @Tianxiao0502",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 2,
+                "username": "Aki_MountainE"
+              },
+              {
+                "end": 32,
+                "start": 20,
+                "username": "Eternal1uv9"
+              },
+              {
+                "end": 44,
+                "start": 33,
+                "username": "SummerTWT9"
+              },
+              {
+                "end": 61,
+                "start": 48,
+                "username": "shungleemain"
+              },
+              {
+                "end": 76,
+                "start": 68,
+                "username": "K1ku21_"
+              },
+              {
+                "end": 94,
+                "start": 81,
+                "username": "Tianxiao0502"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/akinoyo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/akinoyo",
+                "start": 0,
+                "url": "https://t.co/IopkqyzpO2"
+              }
+            ]
+          }
+        },
+        "id": "1567203042872926208",
+        "is_identity_verified": false,
+        "location": "偉大的天國",
+        "most_recent_tweet_id": "2119628062304461227",
+        "name": "AkiNoYo！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1567203042872926208/1775441828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040976214756843520/I0deaB8C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1255,
+          "following_count": 1139,
+          "like_count": 5984,
+          "listed_count": 1,
+          "media_count": 180,
+          "tweet_count": 2031
+        },
+        "url": "https://t.co/IopkqyzpO2",
+        "username": "Akinoyo_desu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-08-25T10:51:59.000Z",
+        "description": "脑内剧场丨屎壳郎 | 链上难民丨异端邪说 | 奶家军 | 我是SB",
+        "id": "768762843076321281",
+        "is_identity_verified": false,
+        "location": "厕所",
+        "most_recent_tweet_id": "2119627563676918127",
+        "name": "玲珑鸡翅",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/768762843076321281/1772003781",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2031925972136869888/8IYcYyc1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4564,
+          "following_count": 3617,
+          "like_count": 38591,
+          "listed_count": 5,
+          "media_count": 500,
+          "tweet_count": 38686
+        },
+        "url": "",
+        "username": "lazzzy_42",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
